@@ -60,6 +60,14 @@ lint.extend-select = [
 #    "PLR2004", # Magic value used in comparison, ...
 #    "S311", # Standard pseudo-random generators are not suitable for cryptographic purposes
 ]
+"scripts/events_scraper.py" = [
+    "T201",
+    "E501",
+    "PLR1711",
+    "COM812",
+    "R295",
+    "S101", # allow asserts
+]
 
 [tool.pytest]
 DJANGO_SETTINGS_MODULE = "desparchado.settings.test"
@@ -71,3 +79,6 @@ addopts = [
     "--cov=./",
     "--no-cov-on-fail",
 ]
+
+[tool.marimo.runtime]
+dotenv = [".env"]
